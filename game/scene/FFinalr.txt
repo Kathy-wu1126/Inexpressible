@@ -7,3 +7,4 @@ callScene:Stone4Final.txt
 setTextbox:on;
 Yes, this should be the original order of the stones...  -fontSize=default;
 This child lost everything in the end... So what really happened back then?  -fontSize=default;
+changeScene:chapter1.1.txt;

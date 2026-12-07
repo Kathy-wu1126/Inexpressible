@@ -3,7 +3,6 @@ intro:you walked deeper into the ruin and found another set of turtleshell remai
 choose:Pick up the turtleshells:;
 setTextbox:on;
 Wait, there are even more turtle shells....|four... -fontSize=default;
- -fontSize=default;
 changeBg:父母.jpg;
 What does 'mukn yü fusm' mean?  -fontSize=default;
 choose:Sister and Son:l_1w.txt|Cat and Dog:l_1w.txt|Mother and Father:l_1r.txt|Sister and Brother:l_1w.txt;
