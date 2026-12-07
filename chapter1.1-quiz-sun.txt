@@ -1,0 +1,8 @@
+Professor Aelius:Which word means “sun”?;
+choose:Drulüsm:sunRetry|Chiaanyaosm:sunCorrect|Traanjüann:sunRetry;
+label:sunRetry;
+Professor Aelius:Recall the word we paired with “sun.” Try again.;
+changeScene:chapter1.1-quiz-sun.txt;
+label:sunCorrect;
+Professor Aelius:Correct. Chiaanyaosm means “sun.”;
+changeScene:chapter1.1-quiz-summer.txt;
