@@ -1,9 +1,0 @@
-Professor Aelius:What does “drulüsm” mean?;
-choose:Winter:summerRetry|Spring:summerRetry|Summer:summerCorrect;
-label:summerRetry;
-Professor Aelius:Think of the warmest season. Try again.;
-changeScene:chapter1.1-quiz-summer.txt;
-label:summerCorrect;
-Professor Aelius:Correct. Drulüsm means “summer.” Well done.;
-intro:End of Chapter 1.1;
-changeScene:chapter1.2.txt;
