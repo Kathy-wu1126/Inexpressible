@@ -1,8 +1,0 @@
-Professor Aelius:What does “traanjüann” mean?;
-choose:Moon:moonCorrect|Sun:moonRetry|Summer:moonRetry;
-label:moonRetry;
-Professor Aelius:Think of what shines at night. Try again.;
-changeScene:chapter1.1-quiz-moon.txt;
-label:moonCorrect;
-Professor Aelius:Correct. Traanjüann means “moon.”;
-changeScene:chapter1.1-quiz-sun.txt;
