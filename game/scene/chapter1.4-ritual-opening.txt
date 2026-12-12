@@ -1,0 +1,8 @@
+Fariqe:The first margin note says the ring takes the name of the place it encloses. Which lines belong at the beginning?;
+choose:Name the passage → Trace the ring:openingCorrect|Trace the ring → Name the passage:openingRetry|Set the marker → Trace the ring:openingRetry;
+label:openingRetry;
+Libishu:If the ring takes the passage’s name, we need to have named the passage before tracing it.;
+changeScene:chapter1.4-ritual-opening.txt;
+label:openingCorrect;
+Protag:Name the passage, then trace the ring around the marker’s place. That sets the ritual’s target and boundary.;
+changeScene:chapter1.4-ritual-anchor.txt;

@@ -1,0 +1,9 @@
+Fariqe:The last note says the boundary has to remain in place until the binding is closed. What are the final two lines?;
+choose:Close the binding → Erase the ring:closingCorrect|Erase the ring → Close the binding:closingRetry|Erase the ring → Set the marker:closingRetry;
+label:closingRetry;
+Libishu:If we erase the ring first, there’s no boundary left while the binding is still open.;
+changeScene:chapter1.4-ritual-closing.txt;
+label:closingCorrect;
+Protag:Close the binding, then erase the ring. That’s all eight lines, in order.;
+You copy the sequence into your notebook. Name the passage. Trace the ring. Mark the doorway with a gap. Set the marker at the gap. Speak the binding. Wait for the light to steady. Close the binding. Erase the ring. -clear;
+changeScene:chapter1.4-aftermath.txt;

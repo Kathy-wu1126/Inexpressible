@@ -1,0 +1,14 @@
+bgm:none;
+setTextbox:on -next;
+changeBg:chapter1.6a-meeting-room.png -next;
+intro:Chapter 1.6a|Building the Ritual;
+Tapestries and shelves of arcane books line the old meeting room. A long table divides the room, its chairs filled with Pastspeakers of several generations. -clear;
+You, Libishu, and Fariqe sit near the podium with Tyr beside you. The academy’s government liaison sets a glass of water next to Libishu’s notes. -clear;
+Academy Liaison:There’s no rush. Take a moment if you need one.;
+Tyr:Thank you all for gathering. Today, we are here to witness the proposal and execution of a ritual designed by our promising students. You may begin.;
+You stand. Across the table, a senior Pastspeaker sets down their pen and gives you their full attention. -clear;
+Protag:We’ve spent considerable time studying the Chaos Dimension and the rudimentary magic system of Portunian. Through my dreams, the boundary between our reality and the Chaos Dimension has blurred enough for me to cross. We believe we’ve discovered a way to create a stable link between the two.;
+Libishu:Our goal is to use this link to gather reliable data from the Chaos Dimension. This ritual should allow us to access it at will. We’ve ensured that every detail is accurate.;
+Tyr:Proceed when ready.;
+You name the passage and trace the ring. Fariqe marks a gap at the threshold, and Libishu sets the marker in it. You lay out three candidate invocations beside the manuscript. -clear;
+changeScene:chapter1.6a-incantation.txt;

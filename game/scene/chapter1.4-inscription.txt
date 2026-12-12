@@ -1,0 +1,13 @@
+Protag:Drulüsm, traanjüann yaos.;
+Libishu:I recognise the middle word. Does that help with the whole sentence?;
+choose:Summer, the moon shines.:inscriptionCorrect|Summer, the sun shines.:inscriptionRetry|Winter, the moon shines.:inscriptionRetry;
+label:inscriptionRetry;
+Fariqe:Think back to the words for summer and moon. The last word is the one we glossed as “shine.”;
+changeScene:chapter1.4-inscription.txt;
+label:inscriptionCorrect;
+Protag:Summer, the moon shines. That’s the condition written above the instructions.;
+Fariqe:And the drawing beside it shows a passage lit with a steady glow. This looks like a ritual for making a way marker.;
+Libishu:Here are the eight instructions as they’re laid out on the tablet.;
+Erase the ring. Set the marker at the gap. Speak the binding. Name the passage. Wait for the light to steady. Close the binding. Mark the doorway with a gap. Trace the ring around the marker’s place. -clear;
+Fariqe:There are little notes in the margins. We can use those to work out what comes first.;
+changeScene:chapter1.4-ritual-opening.txt;

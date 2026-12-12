@@ -1,0 +1,8 @@
+Fariqe:The manuscript says the passage must hold to the marker inside the ring. Once the light steadies, we can close the binding. Which invocation matches that reading?;
+choose:Chaos passage, follow the light beyond the ring.:incantationRetry|Chaos passage, hold to this marker until the light steadies.:incantationCorrect|Chaos passage, release this marker before the light steadies.:incantationRetry;
+label:incantationRetry;
+Libishu:Check the ring and the timing. The passage has to stay bound to the marker while the light settles.;
+changeScene:chapter1.6a-incantation.txt;
+label:incantationCorrect;
+Protag:Chaos passage, hold to this marker until the light steadies.;
+changeScene:chapter1.6a-ritual-failure.txt;

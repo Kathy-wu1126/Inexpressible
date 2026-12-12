@@ -1,0 +1,13 @@
+Fariqe:We know what it does and how it’s put together. That’s enough for today.;
+Libishu:I was about to say we could try it.;
+Protag:In my nightmare, the dark part was deciding to go one step farther. I’d like to stop here.;
+Libishu looks down at their boot, then puts an arm around Fariqe. You leave the tablet where you found it and take the notebook. -clear;
+changeBg:chapter1.4-ruin-gallery.png -next;
+Tyr is waiting on the other side of the chalk line. His eyes go straight to Libishu’s ankle. -clear;
+Tyr:Can you make it back with help?;
+Libishu:Yes. Fariqe helped with the worst of it.;
+Tyr:Good. My office tomorrow morning, all three of you. Bring whatever you wrote down.;
+You close the notebook. Looking back once, you can still see the chalk line from where you stand. From inside the gallery, it was easy to forget it was there. -clear;
+intro:End of Chapter 1.4;
+intro:At the next morning’s meeting, Tyr asked whether the way-marker ritual could hold a passage between worlds. Over the following weeks, the three of you prepared a demonstration.;
+changeScene:chapter1.6a.txt;

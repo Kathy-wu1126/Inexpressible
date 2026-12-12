@@ -1,0 +1,8 @@
+Fariqe:The little sketch here shows a bright marker with two shadows. In the next sketch, it has one steady shadow.;
+choose:Wait for the light to steady → Speak the binding:bindingRetry|Close the binding → Wait for the light to steady:bindingRetry|Speak the binding → Wait for the light to steady:bindingCorrect;
+label:bindingRetry;
+Libishu:We have to give the marker light before we can watch the light settle.;
+changeScene:chapter1.4-ritual-binding.txt;
+label:bindingCorrect;
+Protag:Speak the binding, then wait for the light to steady. So the words start the ritual, and a steady light tells you it’s ready to close.;
+changeScene:chapter1.4-ritual-closing.txt;

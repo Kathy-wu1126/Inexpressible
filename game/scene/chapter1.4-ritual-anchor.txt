@@ -1,0 +1,8 @@
+Libishu:There’s a break in the circle on this drawing, right by the doorway. The marker is drawn sitting in that break.;
+choose:Set the marker → Mark the doorway with a gap:anchorRetry|Mark the doorway with a gap → Set the marker:anchorCorrect|Speak the binding → Set the marker:anchorRetry;
+label:anchorRetry;
+Fariqe:The doorway tells us where the gap goes. Once the gap is marked, we know exactly where to put the marker.;
+changeScene:chapter1.4-ritual-anchor.txt;
+label:anchorCorrect;
+Protag:Mark the doorway with a gap, then set the marker there. The gap gives the light a way out toward the passage.;
+changeScene:chapter1.4-ritual-binding.txt;
