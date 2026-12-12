@@ -5,5 +5,5 @@ Professor Aelius:Think of the warmest season. Try again.;
 changeScene:chapter1.1-quiz-summer.txt;
 label:summerCorrect;
 Professor Aelius:Correct. Drulüsm means “summer.” Well done.;
-intro:End of Chapter 1.1;
+intro:End of Chapter 1.1a;
 changeScene:chapter1.2.txt;

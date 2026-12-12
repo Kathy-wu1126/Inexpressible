@@ -1,7 +1,7 @@
 bgm:none;
 setTextbox:on -next;
 changeBg:chapter1.1-academy-exterior.png -next;
-intro:Chapter 1.1|First Month in Past Speakers Academy;
+intro:Chapter 1.1a|First Month in Past Speakers Academy;
 The Pastspeakers Academy rises among towering trees, its ancient stonework glimpsed through the branches. -clear;
 changeBg:chapter1.1-main-corridor.png -next;
 Students and teachers fill the main corridor. Tyr, your mentor, walks beside you, watching the crowd with a discerning eye. -clear;

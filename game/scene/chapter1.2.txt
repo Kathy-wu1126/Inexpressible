@@ -34,4 +34,5 @@ Moonlight washes over the academy grounds. High above the path, a figure steps a
 The official assigned to coordinate with Tyr folds a copy of the academy patrol schedule. Beside it lies a note with the trio's route to the dormitory in the official's handwriting. The same route had reached the Silence Cult before dusk. -clear;
 The official slips the note beneath a black cloak and puts out the lamp. -clear;
 intro:End of Chapter 1.2;
-end:;
+intro:After the ambush, Tyr stepped up patrols. Before the three of you returned to the ruins, he marked how far you were allowed to go.;
+changeScene:chapter1.4.txt;
